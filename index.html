@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Dossier Personnel</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #ffffff;
+    scroll-behavior: smooth;
+}
+
+section {
+    min-height: 100vh;
+    padding: 80px 12%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    padding: 45px;
+    border-radius: 15px;
+    max-width: 800px;
+    width: 100%;
+}
+
+h1, h2 {
+    font-weight: 300;
+    margin-bottom: 20px;
+}
+
+p {
+    line-height: 1.7;
+    margin-bottom: 20px;
+    font-size: 1.05rem;
+}
+
+.menu {
+    text-align: center;
+}
+
+.menu button {
+    display: block;
+    margin: 15px auto;
+    width: 260px;
+    padding: 14px;
+    font-size: 1rem;
+    border: 1px solid white;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.menu button:hover {
+    background: white;
+    color: #203a43;
+}
+
+.back {
+    margin-top: 30px;
+    padding: 12px 28px;
+    border: 1px solid white;
+    background: none;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.back:hover {
+    background: white;
+    color: #203a43;
+}
+</style>
+</head>
+
+<body>
+
+<section id="sommaire">
+    <div class="container menu">
+        <h1>Dossier Personnel</h1>
+        <p>Présentation de mon parcours scolaire et de mes compétences.</p>
+
+        <button onclick="go('scolarite')">Parcours scolaire</button>
+        <button onclick="go('competence1')">Compétence 1</button>
+        <button onclick="go('competence2')">Compétence 2</button>
+    </div>
+</section>
+
+<section id="scolarite">
+    <div class="container">
+        <h2>Parcours scolaire</h2>
+
+        <p>
+        ✏️ À modifier :  
+        Décris ici ton parcours scolaire (établissements, diplômes, années, etc.).
+        </p>
+
+        <p>
+        ✏️ À modifier :  
+        Explique ce que ces expériences t’ont apporté.
+        </p>
+
+        <button class="back" onclick="go('sommaire')">Retour au sommaire</button>
+    </div>
+</section>
+
+<section id="competence1">
+    <div class="container">
+        <h2>Compétence 1 — Esprit d’analyse</h2>
+
+        <p>
+        J’ai développé une capacité d’analyse me permettant
+        d’aborder les situations avec méthode et réflexion.
+        </p>
+
+        <p>
+        Cette rigueur se traduit par une organisation efficace
+        et une attention portée aux détails.
+        </p>
+
+        <button class="back" onclick="go('sommaire')">Retour au sommaire</button>
+    </div>
+</section>
+
+<section id="competence2">
+    <div class="container">
+        <h2>Compétence 2 — Autonomie et adaptabilité</h2>
+
+        <p>
+        Je sais travailler de manière autonome tout en m’adaptant
+        rapidement aux nouvelles situations.
+        </p>
+
+        <p>
+        Cette capacité me permet d’évoluer efficacement
+        dans différents environnements.
+        </p>
+
+        <button class="back" onclick="go('sommaire')">Retour au sommaire</button>
+    </div>
+</section>
+
+<script>
+function go(section) {
+    document.getElementById(section).scrollIntoView({ behavior: 'smooth' });
+}
+</script>
+
+</body>
+</html>
